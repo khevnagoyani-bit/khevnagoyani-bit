@@ -1,8 +1,4 @@
-<div align="center">
-
-![Khevna Goyani](banner.gif)
-
-[![Typing](https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&pause=900&color=B37CFF&center=true&vCenter=true&width=700&lines=Python+Developer+%F0%9F%90%8D;Data+Analytics+Enthusiast+%F0%9F%93%8A;Learning+SQL%2C+Excel+%26+Power+BI+%E2%9C%A8)](https://github.com/khevnagoyani-bit)
+font=Poppins&weight=700&size=30&pause=900&color=B37CFF&center=true&vCenter=true&width=700&lines=Python+Developer+%F0%9F%90%8D;Data+Analytics+Enthusiast+%F0%9F%93%8A;Learning+SQL%2C+Excel+%26+Power+BI+%E2%9C%A8)](https://github.com/khevnagoyani-bit)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/khevnagoyani)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khevnagoyani@gmail.com)
