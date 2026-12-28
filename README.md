@@ -83,16 +83,7 @@ I decide what I want to find out, handle blanks, repeats and messy formats, comp
 | Project | Area |
 |:---|:---|
 | [Netflix Data Analysis](https://github.com/khevnagoyani-bit/Netflix-Data-Analysis-Week3) | Excel dashboard |
-| [Retail Sales Data Analyzer](https://github.com/khevnagoyani-bit/Final_Project_Python_Reital_Sales_Data_Analyzer) | Python |
-| [Final SQL Project](https://github.com/khevnagoyani-bit/Final-Project-SQL) | SQL |
-| [Hospital Management](https://github.com/khevnagoyani-bit/PRECTICAL-SQL-hospital_management-) | SQL |
-| [Excel Final Project](https://github.com/khevnagoyani-bit/excel_final_pr) | Excel |
-| [Data Transformer](https://github.com/khevnagoyani-bit/DATA-TRANSFORMER) | GitHub project |
-| [Data Digger](https://github.com/khevnagoyani-bit/Data-Digger) | GitHub project |
-| [Visualizer](https://github.com/khevnagoyani-bit/Visualizer) | Python |
-| [Modular Packager](https://github.com/khevnagoyani-bit/Moduler-Packager) | Python |
-| [File Operator](https://github.com/khevnagoyani-bit/file-operator) | Python |
-| [NumPy Analyzer](https://github.com/khevnagoyani-bit/numpy-analyzer.py) | Python |
+
 
 <h2 align="center">🎯 Goals</h2>
 
