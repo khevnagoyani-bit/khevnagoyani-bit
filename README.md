@@ -82,8 +82,12 @@ I decide what I want to find out, handle blanks, repeats and messy formats, comp
 
 | Project | Area |
 |:---|:---|
-| [Netflix Data Analysis](https://github.com/khevnagoyani-bit/Netflix-Data-Analysis-Week3) | Excel dashboard |
-
+| [BCG GenAI Financial Analysis](https://github.com/khevnagoyani-bit/BCG-GenAI-Financial-Analysis) | Financial data analysis |
+| [BCG Financial Chatbot](https://github.com/khevnagoyani-bit/BCG_Chatbot_) | Chatbot |
+| [Netflix Data Analysis](https://github.com/khevnagoyani-bit/Netflix-Data-Analysis) | Data analysis |
+| [Netflix Data Analysis: Week 2](https://github.com/khevnagoyani-bit/Netflix-Data-Analysis-Week2) | Data analysis |
+| [Netflix Data Analysis: Week 3](https://github.com/khevnagoyani-bit/Netflix-Data-Analysis-Week3) | Excel dashboard |
+| [Netflix Insights Report: Week 4](https://github.com/khevnagoyani-bit/Netflix-Insights-Report-Week4) | Insights report |
 
 <h2 align="center">🎯 Goals</h2>
 
